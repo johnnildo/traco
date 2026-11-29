@@ -1,0 +1,44 @@
+Input driver version is 1.0.1
+Input device ID: bus 0x0 vendor 0x45e product 0x99f version 0x0
+Input device name: "IPTS 045E:099F Stylus"
+Supported events:
+  Event type 0 (EV_SYN)
+  Event type 1 (EV_KEY)
+    Event code 320 (BTN_TOOL_PEN)
+    Event code 321 (BTN_TOOL_RUBBER)
+    Event code 330 (BTN_TOUCH)
+    Event code 331 (BTN_STYLUS)
+  Event type 3 (EV_ABS)
+    Event code 0 (ABS_X)
+      Value      0
+      Min        0
+      Max     9600
+      Resolution      37
+    Event code 1 (ABS_Y)
+      Value      0
+      Min        0
+      Max     7200
+      Resolution      42
+    Event code 24 (ABS_PRESSURE)
+      Value      0
+      Min        0
+      Max     4096
+    Event code 26 (ABS_TILT_X)
+      Value      0
+      Min        0
+      Max    18000
+      Resolution    5730
+    Event code 27 (ABS_TILT_Y)
+      Value      0
+      Min        0
+      Max    18000
+      Resolution    5730
+    Event code 40 (ABS_MISC)
+      Value      0
+      Min        0
+      Max    65535
+  Event type 4 (EV_MSC)
+    Event code 4 (MSC_SCAN)
+Properties:
+  Property type 1 (INPUT_PROP_DIRECT)
+Testing ... (interrupt to exit)

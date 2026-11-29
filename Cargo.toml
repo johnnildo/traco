@@ -1,0 +1,22 @@
+[package]
+name = "traco"
+version = "0.1.0"
+edition = "2024"
+description = "Pen drawing app for the Surface Pro 7"
+license = "MIT"
+
+[dependencies]
+# Pinned exactly: 0.31 is still in beta and its Wayland tablet-v2 support is why we use it.
+winit = "=0.31.0-beta.3"
+wgpu = "30"
+pollster = "0.4"
+bytemuck = { version = "1", features = ["derive"] }
+log = "0.4"
+env_logger = "0.11"
+
+[profile.release]
+debug = "line-tables-only"
+
+# Local fix: hide the cursor for tablet tools (see vendor/README.md).
+[patch.crates-io]
+winit-wayland = { path = "vendor/winit-wayland" }

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=traço
+Comment=Pen drawing
+Exec=traco
+Icon=applications-graphics
+Terminal=false
+Categories=Graphics;2DGraphics;
+StartupWMClass=traco

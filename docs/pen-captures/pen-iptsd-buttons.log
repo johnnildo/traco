@@ -1,0 +1,802 @@
+Input driver version is 1.0.1
+Input device ID: bus 0x6 vendor 0x45e product 0x99f version 0x0
+Input device name: "IPTSD Virtual Stylus 045E:099F"
+Supported events:
+  Event type 0 (EV_SYN)
+  Event type 1 (EV_KEY)
+    Event code 320 (BTN_TOOL_PEN)
+    Event code 321 (BTN_TOOL_RUBBER)
+    Event code 330 (BTN_TOUCH)
+    Event code 331 (BTN_STYLUS)
+  Event type 3 (EV_ABS)
+    Event code 0 (ABS_X)
+      Value   3774
+      Min        0
+      Max     9600
+      Resolution      37
+    Event code 1 (ABS_Y)
+      Value   2063
+      Min        0
+      Max     7200
+      Resolution      42
+    Event code 24 (ABS_PRESSURE)
+      Value      0
+      Min        0
+      Max     4096
+    Event code 26 (ABS_TILT_X)
+      Value  -1384
+      Min    -9000
+      Max     9000
+      Resolution    5730
+    Event code 27 (ABS_TILT_Y)
+      Value   -499
+      Min    -9000
+      Max     9000
+      Resolution    5730
+    Event code 40 (ABS_MISC)
+      Value      0
+      Min        0
+      Max    65535
+Properties:
+  Property type 0 (INPUT_PROP_POINTER)
+  Property type 1 (INPUT_PROP_DIRECT)
+Testing ... (interrupt to exit)
+Event: time 1795920238.607562, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 1
+Event: time 1795920238.607562, type 3 (EV_ABS), code 0 (ABS_X), value 6536
+Event: time 1795920238.607562, type 3 (EV_ABS), code 1 (ABS_Y), value 4646
+Event: time 1795920238.607562, -------------- SYN_REPORT ------------
+Event: time 1795920238.617193, type 3 (EV_ABS), code 0 (ABS_X), value 6855
+Event: time 1795920238.617193, type 3 (EV_ABS), code 1 (ABS_Y), value 4952
+Event: time 1795920238.617193, -------------- SYN_REPORT ------------
+Event: time 1795920238.635198, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 0
+Event: time 1795920238.635198, -------------- SYN_REPORT ------------
+Event: time 1795920238.830345, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 1
+Event: time 1795920238.830345, type 3 (EV_ABS), code 0 (ABS_X), value 6087
+Event: time 1795920238.830345, type 3 (EV_ABS), code 1 (ABS_Y), value 7200
+Event: time 1795920238.830345, type 3 (EV_ABS), code 26 (ABS_TILT_X), value -5764
+Event: time 1795920238.830345, type 3 (EV_ABS), code 27 (ABS_TILT_Y), value -3399
+Event: time 1795920238.830345, -------------- SYN_REPORT ------------
+Event: time 1795920238.844932, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 0
+Event: time 1795920238.844932, -------------- SYN_REPORT ------------
+Event: time 1795920241.733970, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 1
+Event: time 1795920241.733970, type 3 (EV_ABS), code 0 (ABS_X), value 4586
+Event: time 1795920241.733970, type 3 (EV_ABS), code 1 (ABS_Y), value 2933
+Event: time 1795920241.733970, -------------- SYN_REPORT ------------
+Event: time 1795920241.755503, type 3 (EV_ABS), code 0 (ABS_X), value 4573
+Event: time 1795920241.755503, type 3 (EV_ABS), code 1 (ABS_Y), value 2945
+Event: time 1795920241.755503, -------------- SYN_REPORT ------------
+Event: time 1795920241.771777, type 3 (EV_ABS), code 0 (ABS_X), value 4582
+Event: time 1795920241.771777, type 3 (EV_ABS), code 1 (ABS_Y), value 2938
+Event: time 1795920241.771777, -------------- SYN_REPORT ------------
+Event: time 1795920241.793040, type 3 (EV_ABS), code 0 (ABS_X), value 4559
+Event: time 1795920241.793040, type 3 (EV_ABS), code 1 (ABS_Y), value 2927
+Event: time 1795920241.793040, -------------- SYN_REPORT ------------
+Event: time 1795920241.809526, type 3 (EV_ABS), code 0 (ABS_X), value 4567
+Event: time 1795920241.809526, type 3 (EV_ABS), code 1 (ABS_Y), value 2923
+Event: time 1795920241.809526, -------------- SYN_REPORT ------------
+Event: time 1795920241.825942, type 3 (EV_ABS), code 0 (ABS_X), value 4585
+Event: time 1795920241.825942, type 3 (EV_ABS), code 1 (ABS_Y), value 2935
+Event: time 1795920241.825942, -------------- SYN_REPORT ------------
+Event: time 1795920241.842938, type 3 (EV_ABS), code 0 (ABS_X), value 4588
+Event: time 1795920241.842938, type 3 (EV_ABS), code 1 (ABS_Y), value 2946
+Event: time 1795920241.842938, -------------- SYN_REPORT ------------
+Event: time 1795920241.858550, type 3 (EV_ABS), code 0 (ABS_X), value 4599
+Event: time 1795920241.858550, type 3 (EV_ABS), code 1 (ABS_Y), value 2940
+Event: time 1795920241.858550, -------------- SYN_REPORT ------------
+Event: time 1795920241.876166, type 3 (EV_ABS), code 0 (ABS_X), value 4581
+Event: time 1795920241.876166, type 3 (EV_ABS), code 1 (ABS_Y), value 2963
+Event: time 1795920241.876166, -------------- SYN_REPORT ------------
+Event: time 1795920241.902189, type 3 (EV_ABS), code 0 (ABS_X), value 4579
+Event: time 1795920241.902189, type 3 (EV_ABS), code 1 (ABS_Y), value 2952
+Event: time 1795920241.902189, -------------- SYN_REPORT ------------
+Event: time 1795920241.916085, type 3 (EV_ABS), code 0 (ABS_X), value 4580
+Event: time 1795920241.916085, type 3 (EV_ABS), code 1 (ABS_Y), value 2940
+Event: time 1795920241.916085, -------------- SYN_REPORT ------------
+Event: time 1795920241.931019, type 3 (EV_ABS), code 0 (ABS_X), value 4584
+Event: time 1795920241.931019, type 3 (EV_ABS), code 1 (ABS_Y), value 2936
+Event: time 1795920241.931019, -------------- SYN_REPORT ------------
+Event: time 1795920241.950224, type 3 (EV_ABS), code 0 (ABS_X), value 4572
+Event: time 1795920241.950224, type 3 (EV_ABS), code 1 (ABS_Y), value 2949
+Event: time 1795920241.950224, -------------- SYN_REPORT ------------
+Event: time 1795920241.962517, type 3 (EV_ABS), code 0 (ABS_X), value 4584
+Event: time 1795920241.962517, type 3 (EV_ABS), code 1 (ABS_Y), value 2960
+Event: time 1795920241.962517, -------------- SYN_REPORT ------------
+Event: time 1795920241.980033, type 3 (EV_ABS), code 1 (ABS_Y), value 2947
+Event: time 1795920241.980033, -------------- SYN_REPORT ------------
+Event: time 1795920241.998519, type 3 (EV_ABS), code 0 (ABS_X), value 4564
+Event: time 1795920241.998519, type 3 (EV_ABS), code 1 (ABS_Y), value 2937
+Event: time 1795920241.998519, -------------- SYN_REPORT ------------
+Event: time 1795920242.013413, type 3 (EV_ABS), code 0 (ABS_X), value 4568
+Event: time 1795920242.013413, -------------- SYN_REPORT ------------
+Event: time 1795920242.027904, type 3 (EV_ABS), code 0 (ABS_X), value 4557
+Event: time 1795920242.027904, type 3 (EV_ABS), code 1 (ABS_Y), value 2929
+Event: time 1795920242.027904, -------------- SYN_REPORT ------------
+Event: time 1795920242.060728, type 3 (EV_ABS), code 0 (ABS_X), value 4558
+Event: time 1795920242.060728, type 3 (EV_ABS), code 1 (ABS_Y), value 2935
+Event: time 1795920242.060728, -------------- SYN_REPORT ------------
+Event: time 1795920242.075076, type 3 (EV_ABS), code 0 (ABS_X), value 4552
+Event: time 1795920242.075076, type 3 (EV_ABS), code 1 (ABS_Y), value 2958
+Event: time 1795920242.075076, -------------- SYN_REPORT ------------
+Event: time 1795920242.090763, type 3 (EV_ABS), code 0 (ABS_X), value 4549
+Event: time 1795920242.090763, type 3 (EV_ABS), code 1 (ABS_Y), value 2957
+Event: time 1795920242.090763, -------------- SYN_REPORT ------------
+Event: time 1795920242.113740, type 3 (EV_ABS), code 0 (ABS_X), value 4519
+Event: time 1795920242.113740, type 3 (EV_ABS), code 1 (ABS_Y), value 2966
+Event: time 1795920242.113740, -------------- SYN_REPORT ------------
+Event: time 1795920242.146219, type 3 (EV_ABS), code 0 (ABS_X), value 4540
+Event: time 1795920242.146219, type 3 (EV_ABS), code 1 (ABS_Y), value 2996
+Event: time 1795920242.146219, -------------- SYN_REPORT ------------
+Event: time 1795920242.160486, type 3 (EV_ABS), code 0 (ABS_X), value 4542
+Event: time 1795920242.160486, type 3 (EV_ABS), code 1 (ABS_Y), value 2998
+Event: time 1795920242.160486, -------------- SYN_REPORT ------------
+Event: time 1795920242.183093, type 3 (EV_ABS), code 0 (ABS_X), value 4530
+Event: time 1795920242.183093, type 3 (EV_ABS), code 1 (ABS_Y), value 3005
+Event: time 1795920242.183093, -------------- SYN_REPORT ------------
+Event: time 1795920242.199947, type 3 (EV_ABS), code 0 (ABS_X), value 4515
+Event: time 1795920242.199947, type 3 (EV_ABS), code 1 (ABS_Y), value 2994
+Event: time 1795920242.199947, -------------- SYN_REPORT ------------
+Event: time 1795920242.218131, type 3 (EV_ABS), code 0 (ABS_X), value 4495
+Event: time 1795920242.218131, type 3 (EV_ABS), code 1 (ABS_Y), value 2976
+Event: time 1795920242.218131, -------------- SYN_REPORT ------------
+Event: time 1795920242.236406, type 3 (EV_ABS), code 0 (ABS_X), value 4480
+Event: time 1795920242.236406, type 3 (EV_ABS), code 1 (ABS_Y), value 2974
+Event: time 1795920242.236406, -------------- SYN_REPORT ------------
+Event: time 1795920242.253567, type 3 (EV_ABS), code 0 (ABS_X), value 4490
+Event: time 1795920242.253567, type 3 (EV_ABS), code 1 (ABS_Y), value 2970
+Event: time 1795920242.253567, -------------- SYN_REPORT ------------
+Event: time 1795920242.289966, type 3 (EV_ABS), code 0 (ABS_X), value 4512
+Event: time 1795920242.289966, type 3 (EV_ABS), code 1 (ABS_Y), value 2959
+Event: time 1795920242.289966, -------------- SYN_REPORT ------------
+Event: time 1795920242.325651, type 3 (EV_ABS), code 0 (ABS_X), value 4517
+Event: time 1795920242.325651, type 3 (EV_ABS), code 1 (ABS_Y), value 2927
+Event: time 1795920242.325651, -------------- SYN_REPORT ------------
+Event: time 1795920242.337836, type 3 (EV_ABS), code 0 (ABS_X), value 4487
+Event: time 1795920242.337836, type 3 (EV_ABS), code 1 (ABS_Y), value 2926
+Event: time 1795920242.337836, -------------- SYN_REPORT ------------
+Event: time 1795920242.355114, type 3 (EV_ABS), code 0 (ABS_X), value 4486
+Event: time 1795920242.355114, type 3 (EV_ABS), code 1 (ABS_Y), value 2916
+Event: time 1795920242.355114, -------------- SYN_REPORT ------------
+Event: time 1795920242.374240, type 3 (EV_ABS), code 0 (ABS_X), value 4498
+Event: time 1795920242.374240, type 3 (EV_ABS), code 1 (ABS_Y), value 2892
+Event: time 1795920242.374240, -------------- SYN_REPORT ------------
+Event: time 1795920242.388879, type 3 (EV_ABS), code 0 (ABS_X), value 4517
+Event: time 1795920242.388879, type 3 (EV_ABS), code 1 (ABS_Y), value 2915
+Event: time 1795920242.388879, -------------- SYN_REPORT ------------
+Event: time 1795920242.403281, type 3 (EV_ABS), code 0 (ABS_X), value 4526
+Event: time 1795920242.403281, type 3 (EV_ABS), code 1 (ABS_Y), value 2924
+Event: time 1795920242.403281, -------------- SYN_REPORT ------------
+Event: time 1795920242.434822, type 3 (EV_ABS), code 0 (ABS_X), value 4541
+Event: time 1795920242.434822, type 3 (EV_ABS), code 1 (ABS_Y), value 2938
+Event: time 1795920242.434822, -------------- SYN_REPORT ------------
+Event: time 1795920242.449923, type 3 (EV_ABS), code 0 (ABS_X), value 4557
+Event: time 1795920242.449923, type 3 (EV_ABS), code 1 (ABS_Y), value 2954
+Event: time 1795920242.449923, -------------- SYN_REPORT ------------
+Event: time 1795920242.466895, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 0
+Event: time 1795920242.466895, -------------- SYN_REPORT ------------
+Event: time 1795920243.393904, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 1
+Event: time 1795920243.393904, type 3 (EV_ABS), code 0 (ABS_X), value 4515
+Event: time 1795920243.393904, type 3 (EV_ABS), code 1 (ABS_Y), value 3006
+Event: time 1795920243.393904, -------------- SYN_REPORT ------------
+Event: time 1795920243.411612, type 1 (EV_KEY), code 331 (BTN_STYLUS), value 1
+Event: time 1795920243.411612, type 3 (EV_ABS), code 0 (ABS_X), value 4512
+Event: time 1795920243.411612, type 3 (EV_ABS), code 1 (ABS_Y), value 2997
+Event: time 1795920243.411612, -------------- SYN_REPORT ------------
+Event: time 1795920243.443551, type 3 (EV_ABS), code 0 (ABS_X), value 4558
+Event: time 1795920243.443551, type 3 (EV_ABS), code 1 (ABS_Y), value 2985
+Event: time 1795920243.443551, -------------- SYN_REPORT ------------
+Event: time 1795920243.497776, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 0
+Event: time 1795920243.497776, type 1 (EV_KEY), code 331 (BTN_STYLUS), value 0
+Event: time 1795920243.497776, -------------- SYN_REPORT ------------
+Event: time 1795920243.514551, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 1
+Event: time 1795920243.514551, type 1 (EV_KEY), code 331 (BTN_STYLUS), value 1
+Event: time 1795920243.514551, type 3 (EV_ABS), code 0 (ABS_X), value 4565
+Event: time 1795920243.514551, type 3 (EV_ABS), code 1 (ABS_Y), value 3015
+Event: time 1795920243.514551, -------------- SYN_REPORT ------------
+Event: time 1795920243.529671, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 0
+Event: time 1795920243.529671, type 1 (EV_KEY), code 331 (BTN_STYLUS), value 0
+Event: time 1795920243.529671, -------------- SYN_REPORT ------------
+Event: time 1795920243.561197, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 1
+Event: time 1795920243.561197, type 3 (EV_ABS), code 0 (ABS_X), value 4564
+Event: time 1795920243.561197, type 3 (EV_ABS), code 1 (ABS_Y), value 2991
+Event: time 1795920243.561197, -------------- SYN_REPORT ------------
+Event: time 1795920243.574263, type 3 (EV_ABS), code 0 (ABS_X), value 4550
+Event: time 1795920243.574263, type 3 (EV_ABS), code 1 (ABS_Y), value 2987
+Event: time 1795920243.574263, -------------- SYN_REPORT ------------
+Event: time 1795920243.591549, type 3 (EV_ABS), code 0 (ABS_X), value 4549
+Event: time 1795920243.591549, type 3 (EV_ABS), code 1 (ABS_Y), value 2981
+Event: time 1795920243.591549, -------------- SYN_REPORT ------------
+Event: time 1795920243.668356, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 0
+Event: time 1795920243.668356, -------------- SYN_REPORT ------------
+Event: time 1795920243.786513, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 1
+Event: time 1795920243.786513, type 3 (EV_ABS), code 0 (ABS_X), value 4488
+Event: time 1795920243.786513, type 3 (EV_ABS), code 1 (ABS_Y), value 2929
+Event: time 1795920243.786513, -------------- SYN_REPORT ------------
+Event: time 1795920243.800785, type 3 (EV_ABS), code 0 (ABS_X), value 4520
+Event: time 1795920243.800785, type 3 (EV_ABS), code 1 (ABS_Y), value 2903
+Event: time 1795920243.800785, -------------- SYN_REPORT ------------
+Event: time 1795920243.833169, type 3 (EV_ABS), code 0 (ABS_X), value 4507
+Event: time 1795920243.833169, type 3 (EV_ABS), code 1 (ABS_Y), value 2922
+Event: time 1795920243.833169, -------------- SYN_REPORT ------------
+Event: time 1795920243.862154, type 3 (EV_ABS), code 0 (ABS_X), value 4501
+Event: time 1795920243.862154, type 3 (EV_ABS), code 1 (ABS_Y), value 2929
+Event: time 1795920243.862154, -------------- SYN_REPORT ------------
+Event: time 1795920243.889893, type 3 (EV_ABS), code 0 (ABS_X), value 4502
+Event: time 1795920243.889893, type 3 (EV_ABS), code 1 (ABS_Y), value 2901
+Event: time 1795920243.889893, -------------- SYN_REPORT ------------
+Event: time 1795920243.907479, type 3 (EV_ABS), code 0 (ABS_X), value 4489
+Event: time 1795920243.907479, type 3 (EV_ABS), code 1 (ABS_Y), value 2891
+Event: time 1795920243.907479, -------------- SYN_REPORT ------------
+Event: time 1795920243.942456, type 3 (EV_ABS), code 0 (ABS_X), value 4513
+Event: time 1795920243.942456, type 3 (EV_ABS), code 1 (ABS_Y), value 2904
+Event: time 1795920243.942456, -------------- SYN_REPORT ------------
+Event: time 1795920243.994783, type 3 (EV_ABS), code 0 (ABS_X), value 4536
+Event: time 1795920243.994783, type 3 (EV_ABS), code 1 (ABS_Y), value 2911
+Event: time 1795920243.994783, -------------- SYN_REPORT ------------
+Event: time 1795920244.012090, type 3 (EV_ABS), code 0 (ABS_X), value 4524
+Event: time 1795920244.012090, type 3 (EV_ABS), code 1 (ABS_Y), value 2928
+Event: time 1795920244.012090, -------------- SYN_REPORT ------------
+Event: time 1795920244.027114, type 3 (EV_ABS), code 0 (ABS_X), value 4528
+Event: time 1795920244.027114, type 3 (EV_ABS), code 1 (ABS_Y), value 2916
+Event: time 1795920244.027114, -------------- SYN_REPORT ------------
+Event: time 1795920244.057492, type 3 (EV_ABS), code 0 (ABS_X), value 4508
+Event: time 1795920244.057492, type 3 (EV_ABS), code 1 (ABS_Y), value 2931
+Event: time 1795920244.057492, -------------- SYN_REPORT ------------
+Event: time 1795920244.103585, type 1 (EV_KEY), code 331 (BTN_STYLUS), value 1
+Event: time 1795920244.103585, type 3 (EV_ABS), code 0 (ABS_X), value 4519
+Event: time 1795920244.103585, type 3 (EV_ABS), code 1 (ABS_Y), value 2946
+Event: time 1795920244.103585, -------------- SYN_REPORT ------------
+Event: time 1795920244.147548, type 3 (EV_ABS), code 0 (ABS_X), value 4509
+Event: time 1795920244.147548, type 3 (EV_ABS), code 1 (ABS_Y), value 2953
+Event: time 1795920244.147548, -------------- SYN_REPORT ------------
+Event: time 1795920244.158709, type 3 (EV_ABS), code 0 (ABS_X), value 4504
+Event: time 1795920244.158709, type 3 (EV_ABS), code 1 (ABS_Y), value 2950
+Event: time 1795920244.158709, -------------- SYN_REPORT ------------
+Event: time 1795920244.176948, type 3 (EV_ABS), code 0 (ABS_X), value 4506
+Event: time 1795920244.176948, type 3 (EV_ABS), code 1 (ABS_Y), value 2947
+Event: time 1795920244.176948, -------------- SYN_REPORT ------------
+Event: time 1795920244.197123, type 3 (EV_ABS), code 0 (ABS_X), value 4510
+Event: time 1795920244.197123, type 3 (EV_ABS), code 1 (ABS_Y), value 2948
+Event: time 1795920244.197123, -------------- SYN_REPORT ------------
+Event: time 1795920244.225065, type 3 (EV_ABS), code 0 (ABS_X), value 4523
+Event: time 1795920244.225065, type 3 (EV_ABS), code 1 (ABS_Y), value 2945
+Event: time 1795920244.225065, -------------- SYN_REPORT ------------
+Event: time 1795920244.257053, type 3 (EV_ABS), code 0 (ABS_X), value 4521
+Event: time 1795920244.257053, type 3 (EV_ABS), code 1 (ABS_Y), value 2931
+Event: time 1795920244.257053, -------------- SYN_REPORT ------------
+Event: time 1795920244.276981, type 3 (EV_ABS), code 0 (ABS_X), value 4517
+Event: time 1795920244.276981, type 3 (EV_ABS), code 1 (ABS_Y), value 2911
+Event: time 1795920244.276981, -------------- SYN_REPORT ------------
+Event: time 1795920244.294693, type 1 (EV_KEY), code 331 (BTN_STYLUS), value 0
+Event: time 1795920244.294693, type 3 (EV_ABS), code 0 (ABS_X), value 4519
+Event: time 1795920244.294693, type 3 (EV_ABS), code 1 (ABS_Y), value 2908
+Event: time 1795920244.294693, -------------- SYN_REPORT ------------
+Event: time 1795920244.312591, type 3 (EV_ABS), code 0 (ABS_X), value 4529
+Event: time 1795920244.312591, type 3 (EV_ABS), code 1 (ABS_Y), value 2902
+Event: time 1795920244.312591, -------------- SYN_REPORT ------------
+Event: time 1795920244.326427, type 3 (EV_ABS), code 0 (ABS_X), value 4519
+Event: time 1795920244.326427, -------------- SYN_REPORT ------------
+Event: time 1795920244.341196, type 3 (EV_ABS), code 0 (ABS_X), value 4515
+Event: time 1795920244.341196, type 3 (EV_ABS), code 1 (ABS_Y), value 2895
+Event: time 1795920244.341196, -------------- SYN_REPORT ------------
+Event: time 1795920244.359204, type 3 (EV_ABS), code 0 (ABS_X), value 4508
+Event: time 1795920244.359204, type 3 (EV_ABS), code 1 (ABS_Y), value 2896
+Event: time 1795920244.359204, -------------- SYN_REPORT ------------
+Event: time 1795920244.385235, type 3 (EV_ABS), code 0 (ABS_X), value 4493
+Event: time 1795920244.385235, type 3 (EV_ABS), code 1 (ABS_Y), value 2900
+Event: time 1795920244.385235, -------------- SYN_REPORT ------------
+Event: time 1795920244.402239, type 3 (EV_ABS), code 0 (ABS_X), value 4476
+Event: time 1795920244.402239, type 3 (EV_ABS), code 1 (ABS_Y), value 2904
+Event: time 1795920244.402239, -------------- SYN_REPORT ------------
+Event: time 1795920244.417021, type 3 (EV_ABS), code 0 (ABS_X), value 4463
+Event: time 1795920244.417021, type 3 (EV_ABS), code 1 (ABS_Y), value 2912
+Event: time 1795920244.417021, -------------- SYN_REPORT ------------
+Event: time 1795920244.447708, type 3 (EV_ABS), code 0 (ABS_X), value 4402
+Event: time 1795920244.447708, type 3 (EV_ABS), code 1 (ABS_Y), value 2924
+Event: time 1795920244.447708, -------------- SYN_REPORT ------------
+Event: time 1795920244.495686, type 3 (EV_ABS), code 0 (ABS_X), value 4251
+Event: time 1795920244.495686, type 3 (EV_ABS), code 1 (ABS_Y), value 2977
+Event: time 1795920244.495686, -------------- SYN_REPORT ------------
+Event: time 1795920244.545953, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 0
+Event: time 1795920244.545953, -------------- SYN_REPORT ------------
+Event: time 1795920245.112527, type 1 (EV_KEY), code 321 (BTN_TOOL_RUBBER), value 1
+Event: time 1795920245.112527, type 3 (EV_ABS), code 0 (ABS_X), value 4589
+Event: time 1795920245.112527, type 3 (EV_ABS), code 1 (ABS_Y), value 2657
+Event: time 1795920245.112527, -------------- SYN_REPORT ------------
+Event: time 1795920245.133052, type 3 (EV_ABS), code 0 (ABS_X), value 4512
+Event: time 1795920245.133052, type 3 (EV_ABS), code 1 (ABS_Y), value 2546
+Event: time 1795920245.133052, -------------- SYN_REPORT ------------
+Event: time 1795920245.150487, type 3 (EV_ABS), code 0 (ABS_X), value 4472
+Event: time 1795920245.150487, type 3 (EV_ABS), code 1 (ABS_Y), value 2512
+Event: time 1795920245.150487, -------------- SYN_REPORT ------------
+Event: time 1795920245.167995, type 3 (EV_ABS), code 0 (ABS_X), value 4414
+Event: time 1795920245.167995, type 3 (EV_ABS), code 1 (ABS_Y), value 2472
+Event: time 1795920245.167995, -------------- SYN_REPORT ------------
+Event: time 1795920245.181135, type 3 (EV_ABS), code 0 (ABS_X), value 4404
+Event: time 1795920245.181135, type 3 (EV_ABS), code 1 (ABS_Y), value 2445
+Event: time 1795920245.181135, -------------- SYN_REPORT ------------
+Event: time 1795920245.196831, type 3 (EV_ABS), code 0 (ABS_X), value 4427
+Event: time 1795920245.196831, type 3 (EV_ABS), code 1 (ABS_Y), value 2440
+Event: time 1795920245.196831, -------------- SYN_REPORT ------------
+Event: time 1795920245.214570, type 3 (EV_ABS), code 0 (ABS_X), value 4410
+Event: time 1795920245.214570, type 3 (EV_ABS), code 1 (ABS_Y), value 2476
+Event: time 1795920245.214570, -------------- SYN_REPORT ------------
+Event: time 1795920245.241170, type 3 (EV_ABS), code 0 (ABS_X), value 4432
+Event: time 1795920245.241170, type 3 (EV_ABS), code 1 (ABS_Y), value 2496
+Event: time 1795920245.241170, -------------- SYN_REPORT ------------
+Event: time 1795920245.258553, type 3 (EV_ABS), code 0 (ABS_X), value 4415
+Event: time 1795920245.258553, type 3 (EV_ABS), code 1 (ABS_Y), value 2488
+Event: time 1795920245.258553, -------------- SYN_REPORT ------------
+Event: time 1795920245.272897, type 3 (EV_ABS), code 0 (ABS_X), value 4414
+Event: time 1795920245.272897, type 3 (EV_ABS), code 1 (ABS_Y), value 2479
+Event: time 1795920245.272897, -------------- SYN_REPORT ------------
+Event: time 1795920245.303605, type 3 (EV_ABS), code 0 (ABS_X), value 4420
+Event: time 1795920245.303605, type 3 (EV_ABS), code 1 (ABS_Y), value 2478
+Event: time 1795920245.303605, -------------- SYN_REPORT ------------
+Event: time 1795920245.344611, type 3 (EV_ABS), code 0 (ABS_X), value 4369
+Event: time 1795920245.344611, type 3 (EV_ABS), code 1 (ABS_Y), value 2503
+Event: time 1795920245.344611, -------------- SYN_REPORT ------------
+Event: time 1795920245.360256, type 3 (EV_ABS), code 0 (ABS_X), value 4308
+Event: time 1795920245.360256, type 3 (EV_ABS), code 1 (ABS_Y), value 2480
+Event: time 1795920245.360256, -------------- SYN_REPORT ------------
+Event: time 1795920245.377288, type 3 (EV_ABS), code 0 (ABS_X), value 4272
+Event: time 1795920245.377288, type 3 (EV_ABS), code 1 (ABS_Y), value 2458
+Event: time 1795920245.377288, -------------- SYN_REPORT ------------
+Event: time 1795920245.404306, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 1
+Event: time 1795920245.404306, type 3 (EV_ABS), code 0 (ABS_X), value 4275
+Event: time 1795920245.404306, type 3 (EV_ABS), code 1 (ABS_Y), value 2444
+Event: time 1795920245.404306, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2681
+Event: time 1795920245.404306, -------------- SYN_REPORT ------------
+Event: time 1795920245.436611, type 3 (EV_ABS), code 0 (ABS_X), value 4277
+Event: time 1795920245.436611, type 3 (EV_ABS), code 1 (ABS_Y), value 2435
+Event: time 1795920245.436611, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2682
+Event: time 1795920245.436611, -------------- SYN_REPORT ------------
+Event: time 1795920245.449866, type 3 (EV_ABS), code 0 (ABS_X), value 4276
+Event: time 1795920245.449866, type 3 (EV_ABS), code 1 (ABS_Y), value 2422
+Event: time 1795920245.449866, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2689
+Event: time 1795920245.449866, -------------- SYN_REPORT ------------
+Event: time 1795920245.466190, type 3 (EV_ABS), code 0 (ABS_X), value 4261
+Event: time 1795920245.466190, type 3 (EV_ABS), code 1 (ABS_Y), value 2402
+Event: time 1795920245.466190, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2678
+Event: time 1795920245.466190, -------------- SYN_REPORT ------------
+Event: time 1795920245.483570, type 3 (EV_ABS), code 0 (ABS_X), value 4244
+Event: time 1795920245.483570, type 3 (EV_ABS), code 1 (ABS_Y), value 2384
+Event: time 1795920245.483570, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2681
+Event: time 1795920245.483570, -------------- SYN_REPORT ------------
+Event: time 1795920245.497978, type 3 (EV_ABS), code 0 (ABS_X), value 4226
+Event: time 1795920245.497978, type 3 (EV_ABS), code 1 (ABS_Y), value 2375
+Event: time 1795920245.497978, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2686
+Event: time 1795920245.497978, -------------- SYN_REPORT ------------
+Event: time 1795920245.509916, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 0
+Event: time 1795920245.509916, type 3 (EV_ABS), code 0 (ABS_X), value 4221
+Event: time 1795920245.509916, type 3 (EV_ABS), code 1 (ABS_Y), value 2373
+Event: time 1795920245.509916, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 0
+Event: time 1795920245.509916, -------------- SYN_REPORT ------------
+Event: time 1795920245.527719, type 3 (EV_ABS), code 0 (ABS_X), value 4214
+Event: time 1795920245.527719, type 3 (EV_ABS), code 1 (ABS_Y), value 2374
+Event: time 1795920245.527719, -------------- SYN_REPORT ------------
+Event: time 1795920245.569107, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 1
+Event: time 1795920245.569107, type 3 (EV_ABS), code 0 (ABS_X), value 4183
+Event: time 1795920245.569107, type 3 (EV_ABS), code 1 (ABS_Y), value 2398
+Event: time 1795920245.569107, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2688
+Event: time 1795920245.569107, -------------- SYN_REPORT ------------
+Event: time 1795920245.586696, type 3 (EV_ABS), code 0 (ABS_X), value 4178
+Event: time 1795920245.586696, type 3 (EV_ABS), code 1 (ABS_Y), value 2415
+Event: time 1795920245.586696, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2696
+Event: time 1795920245.586696, -------------- SYN_REPORT ------------
+Event: time 1795920245.601482, type 3 (EV_ABS), code 0 (ABS_X), value 4180
+Event: time 1795920245.601482, type 3 (EV_ABS), code 1 (ABS_Y), value 2443
+Event: time 1795920245.601482, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2706
+Event: time 1795920245.601482, -------------- SYN_REPORT ------------
+Event: time 1795920245.615107, type 3 (EV_ABS), code 0 (ABS_X), value 4188
+Event: time 1795920245.615107, type 3 (EV_ABS), code 1 (ABS_Y), value 2477
+Event: time 1795920245.615107, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2676
+Event: time 1795920245.615107, -------------- SYN_REPORT ------------
+Event: time 1795920245.631148, type 3 (EV_ABS), code 0 (ABS_X), value 4210
+Event: time 1795920245.631148, type 3 (EV_ABS), code 1 (ABS_Y), value 2523
+Event: time 1795920245.631148, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2675
+Event: time 1795920245.631148, -------------- SYN_REPORT ------------
+Event: time 1795920245.648171, type 3 (EV_ABS), code 0 (ABS_X), value 4227
+Event: time 1795920245.648171, type 3 (EV_ABS), code 1 (ABS_Y), value 2548
+Event: time 1795920245.648171, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2700
+Event: time 1795920245.648171, -------------- SYN_REPORT ------------
+Event: time 1795920245.663455, type 3 (EV_ABS), code 0 (ABS_X), value 4243
+Event: time 1795920245.663455, type 3 (EV_ABS), code 1 (ABS_Y), value 2563
+Event: time 1795920245.663455, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2678
+Event: time 1795920245.663455, -------------- SYN_REPORT ------------
+Event: time 1795920245.675384, type 3 (EV_ABS), code 0 (ABS_X), value 4257
+Event: time 1795920245.675384, type 3 (EV_ABS), code 1 (ABS_Y), value 2571
+Event: time 1795920245.675384, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2681
+Event: time 1795920245.675384, -------------- SYN_REPORT ------------
+Event: time 1795920245.692698, type 3 (EV_ABS), code 0 (ABS_X), value 4275
+Event: time 1795920245.692698, type 3 (EV_ABS), code 1 (ABS_Y), value 2575
+Event: time 1795920245.692698, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2689
+Event: time 1795920245.692698, -------------- SYN_REPORT ------------
+Event: time 1795920245.733155, type 3 (EV_ABS), code 0 (ABS_X), value 4310
+Event: time 1795920245.733155, type 3 (EV_ABS), code 1 (ABS_Y), value 2553
+Event: time 1795920245.733155, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2678
+Event: time 1795920245.733155, -------------- SYN_REPORT ------------
+Event: time 1795920245.750229, type 3 (EV_ABS), code 0 (ABS_X), value 4315
+Event: time 1795920245.750229, type 3 (EV_ABS), code 1 (ABS_Y), value 2530
+Event: time 1795920245.750229, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2683
+Event: time 1795920245.750229, -------------- SYN_REPORT ------------
+Event: time 1795920245.765084, type 3 (EV_ABS), code 1 (ABS_Y), value 2491
+Event: time 1795920245.765084, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2675
+Event: time 1795920245.765084, -------------- SYN_REPORT ------------
+Event: time 1795920245.785390, type 3 (EV_ABS), code 0 (ABS_X), value 4298
+Event: time 1795920245.785390, type 3 (EV_ABS), code 1 (ABS_Y), value 2427
+Event: time 1795920245.785390, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2678
+Event: time 1795920245.785390, -------------- SYN_REPORT ------------
+Event: time 1795920245.839207, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 0
+Event: time 1795920245.839207, type 3 (EV_ABS), code 0 (ABS_X), value 4229
+Event: time 1795920245.839207, type 3 (EV_ABS), code 1 (ABS_Y), value 2411
+Event: time 1795920245.839207, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 0
+Event: time 1795920245.839207, -------------- SYN_REPORT ------------
+Event: time 1795920245.856599, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 1
+Event: time 1795920245.856599, type 3 (EV_ABS), code 0 (ABS_X), value 4193
+Event: time 1795920245.856599, type 3 (EV_ABS), code 1 (ABS_Y), value 2438
+Event: time 1795920245.856599, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2685
+Event: time 1795920245.856599, -------------- SYN_REPORT ------------
+Event: time 1795920245.871617, type 3 (EV_ABS), code 0 (ABS_X), value 4166
+Event: time 1795920245.871617, type 3 (EV_ABS), code 1 (ABS_Y), value 2470
+Event: time 1795920245.871617, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2704
+Event: time 1795920245.871617, -------------- SYN_REPORT ------------
+Event: time 1795920245.903688, type 3 (EV_ABS), code 0 (ABS_X), value 4147
+Event: time 1795920245.903688, type 3 (EV_ABS), code 1 (ABS_Y), value 2556
+Event: time 1795920245.903688, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2697
+Event: time 1795920245.903688, -------------- SYN_REPORT ------------
+Event: time 1795920245.918243, type 3 (EV_ABS), code 0 (ABS_X), value 4150
+Event: time 1795920245.918243, type 3 (EV_ABS), code 1 (ABS_Y), value 2618
+Event: time 1795920245.918243, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2701
+Event: time 1795920245.918243, -------------- SYN_REPORT ------------
+Event: time 1795920245.950115, type 3 (EV_ABS), code 0 (ABS_X), value 4184
+Event: time 1795920245.950115, type 3 (EV_ABS), code 1 (ABS_Y), value 2767
+Event: time 1795920245.950115, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2678
+Event: time 1795920245.950115, -------------- SYN_REPORT ------------
+Event: time 1795920245.982484, type 3 (EV_ABS), code 0 (ABS_X), value 4281
+Event: time 1795920245.982484, type 3 (EV_ABS), code 1 (ABS_Y), value 2865
+Event: time 1795920245.982484, -------------- SYN_REPORT ------------
+Event: time 1795920246.004330, type 3 (EV_ABS), code 0 (ABS_X), value 4355
+Event: time 1795920246.004330, type 3 (EV_ABS), code 1 (ABS_Y), value 2896
+Event: time 1795920246.004330, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2691
+Event: time 1795920246.004330, -------------- SYN_REPORT ------------
+Event: time 1795920246.021748, type 3 (EV_ABS), code 0 (ABS_X), value 4419
+Event: time 1795920246.021748, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2677
+Event: time 1795920246.021748, -------------- SYN_REPORT ------------
+Event: time 1795920246.036083, type 3 (EV_ABS), code 0 (ABS_X), value 4459
+Event: time 1795920246.036083, type 3 (EV_ABS), code 1 (ABS_Y), value 2885
+Event: time 1795920246.036083, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2689
+Event: time 1795920246.036083, -------------- SYN_REPORT ------------
+Event: time 1795920246.069560, type 3 (EV_ABS), code 0 (ABS_X), value 4578
+Event: time 1795920246.069560, type 3 (EV_ABS), code 1 (ABS_Y), value 2809
+Event: time 1795920246.069560, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2688
+Event: time 1795920246.069560, -------------- SYN_REPORT ------------
+Event: time 1795920246.083667, type 3 (EV_ABS), code 0 (ABS_X), value 4609
+Event: time 1795920246.083667, type 3 (EV_ABS), code 1 (ABS_Y), value 2724
+Event: time 1795920246.083667, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2697
+Event: time 1795920246.083667, -------------- SYN_REPORT ------------
+Event: time 1795920246.116285, type 3 (EV_ABS), code 0 (ABS_X), value 4629
+Event: time 1795920246.116285, type 3 (EV_ABS), code 1 (ABS_Y), value 2564
+Event: time 1795920246.116285, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2701
+Event: time 1795920246.116285, -------------- SYN_REPORT ------------
+Event: time 1795920246.169451, type 3 (EV_ABS), code 0 (ABS_X), value 4576
+Event: time 1795920246.169451, type 3 (EV_ABS), code 1 (ABS_Y), value 2451
+Event: time 1795920246.169451, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2703
+Event: time 1795920246.169451, -------------- SYN_REPORT ------------
+Event: time 1795920246.201968, type 3 (EV_ABS), code 0 (ABS_X), value 4435
+Event: time 1795920246.201968, type 3 (EV_ABS), code 1 (ABS_Y), value 2416
+Event: time 1795920246.201968, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2684
+Event: time 1795920246.201968, -------------- SYN_REPORT ------------
+Event: time 1795920246.215070, type 3 (EV_ABS), code 0 (ABS_X), value 4346
+Event: time 1795920246.215070, type 3 (EV_ABS), code 1 (ABS_Y), value 2420
+Event: time 1795920246.215070, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2685
+Event: time 1795920246.215070, -------------- SYN_REPORT ------------
+Event: time 1795920246.231982, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 0
+Event: time 1795920246.231982, type 3 (EV_ABS), code 0 (ABS_X), value 4292
+Event: time 1795920246.231982, type 3 (EV_ABS), code 1 (ABS_Y), value 2441
+Event: time 1795920246.231982, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 0
+Event: time 1795920246.231982, -------------- SYN_REPORT ------------
+Event: time 1795920246.249372, type 3 (EV_ABS), code 0 (ABS_X), value 4249
+Event: time 1795920246.249372, type 3 (EV_ABS), code 1 (ABS_Y), value 2483
+Event: time 1795920246.249372, -------------- SYN_REPORT ------------
+Event: time 1795920246.264114, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 1
+Event: time 1795920246.264114, type 3 (EV_ABS), code 0 (ABS_X), value 4211
+Event: time 1795920246.264114, type 3 (EV_ABS), code 1 (ABS_Y), value 2554
+Event: time 1795920246.264114, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2678
+Event: time 1795920246.264114, -------------- SYN_REPORT ------------
+Event: time 1795920246.281565, type 3 (EV_ABS), code 0 (ABS_X), value 4197
+Event: time 1795920246.281565, type 3 (EV_ABS), code 1 (ABS_Y), value 2640
+Event: time 1795920246.281565, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2679
+Event: time 1795920246.281565, -------------- SYN_REPORT ------------
+Event: time 1795920246.299047, type 3 (EV_ABS), code 0 (ABS_X), value 4213
+Event: time 1795920246.299047, type 3 (EV_ABS), code 1 (ABS_Y), value 2739
+Event: time 1795920246.299047, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2696
+Event: time 1795920246.299047, -------------- SYN_REPORT ------------
+Event: time 1795920246.335610, type 3 (EV_ABS), code 0 (ABS_X), value 4320
+Event: time 1795920246.335610, type 3 (EV_ABS), code 1 (ABS_Y), value 2947
+Event: time 1795920246.335610, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2689
+Event: time 1795920246.335610, -------------- SYN_REPORT ------------
+Event: time 1795920246.353113, type 3 (EV_ABS), code 0 (ABS_X), value 4370
+Event: time 1795920246.353113, type 3 (EV_ABS), code 1 (ABS_Y), value 2964
+Event: time 1795920246.353113, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2684
+Event: time 1795920246.353113, -------------- SYN_REPORT ------------
+Event: time 1795920246.364836, type 3 (EV_ABS), code 0 (ABS_X), value 4426
+Event: time 1795920246.364836, type 3 (EV_ABS), code 1 (ABS_Y), value 2971
+Event: time 1795920246.364836, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2696
+Event: time 1795920246.364836, -------------- SYN_REPORT ------------
+Event: time 1795920246.383097, type 3 (EV_ABS), code 0 (ABS_X), value 4468
+Event: time 1795920246.383097, type 3 (EV_ABS), code 1 (ABS_Y), value 2966
+Event: time 1795920246.383097, -------------- SYN_REPORT ------------
+Event: time 1795920246.388369, type 3 (EV_ABS), code 0 (ABS_X), value 4539
+Event: time 1795920246.388369, type 3 (EV_ABS), code 1 (ABS_Y), value 2954
+Event: time 1795920246.388369, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2689
+Event: time 1795920246.388369, -------------- SYN_REPORT ------------
+Event: time 1795920246.403152, type 3 (EV_ABS), code 0 (ABS_X), value 4599
+Event: time 1795920246.403152, type 3 (EV_ABS), code 1 (ABS_Y), value 2924
+Event: time 1795920246.403152, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2686
+Event: time 1795920246.403152, -------------- SYN_REPORT ------------
+Event: time 1795920246.429131, type 3 (EV_ABS), code 0 (ABS_X), value 4704
+Event: time 1795920246.429131, type 3 (EV_ABS), code 1 (ABS_Y), value 2832
+Event: time 1795920246.429131, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2687
+Event: time 1795920246.429131, -------------- SYN_REPORT ------------
+Event: time 1795920246.446023, type 3 (EV_ABS), code 0 (ABS_X), value 4729
+Event: time 1795920246.446023, type 3 (EV_ABS), code 1 (ABS_Y), value 2775
+Event: time 1795920246.446023, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2678
+Event: time 1795920246.446023, -------------- SYN_REPORT ------------
+Event: time 1795920246.463524, type 3 (EV_ABS), code 0 (ABS_X), value 4736
+Event: time 1795920246.463524, type 3 (EV_ABS), code 1 (ABS_Y), value 2693
+Event: time 1795920246.463524, -------------- SYN_REPORT ------------
+Event: time 1795920246.480105, type 3 (EV_ABS), code 0 (ABS_X), value 4726
+Event: time 1795920246.480105, type 3 (EV_ABS), code 1 (ABS_Y), value 2617
+Event: time 1795920246.480105, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2686
+Event: time 1795920246.480105, -------------- SYN_REPORT ------------
+Event: time 1795920246.497445, type 3 (EV_ABS), code 0 (ABS_X), value 4698
+Event: time 1795920246.497445, type 3 (EV_ABS), code 1 (ABS_Y), value 2546
+Event: time 1795920246.497445, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2683
+Event: time 1795920246.497445, -------------- SYN_REPORT ------------
+Event: time 1795920246.514662, type 3 (EV_ABS), code 0 (ABS_X), value 4632
+Event: time 1795920246.514662, type 3 (EV_ABS), code 1 (ABS_Y), value 2476
+Event: time 1795920246.514662, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2689
+Event: time 1795920246.514662, -------------- SYN_REPORT ------------
+Event: time 1795920246.526394, type 3 (EV_ABS), code 0 (ABS_X), value 4577
+Event: time 1795920246.526394, type 3 (EV_ABS), code 1 (ABS_Y), value 2414
+Event: time 1795920246.526394, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2690
+Event: time 1795920246.526394, -------------- SYN_REPORT ------------
+Event: time 1795920246.543887, type 3 (EV_ABS), code 0 (ABS_X), value 4476
+Event: time 1795920246.543887, type 3 (EV_ABS), code 1 (ABS_Y), value 2356
+Event: time 1795920246.543887, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2689
+Event: time 1795920246.543887, -------------- SYN_REPORT ------------
+Event: time 1795920246.560889, type 3 (EV_ABS), code 0 (ABS_X), value 4410
+Event: time 1795920246.560889, type 3 (EV_ABS), code 1 (ABS_Y), value 2319
+Event: time 1795920246.560889, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2683
+Event: time 1795920246.560889, -------------- SYN_REPORT ------------
+Event: time 1795920246.588992, type 3 (EV_ABS), code 0 (ABS_X), value 4257
+Event: time 1795920246.588992, type 3 (EV_ABS), code 1 (ABS_Y), value 2303
+Event: time 1795920246.588992, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2688
+Event: time 1795920246.588992, -------------- SYN_REPORT ------------
+Event: time 1795920246.603776, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 0
+Event: time 1795920246.603776, type 3 (EV_ABS), code 0 (ABS_X), value 4189
+Event: time 1795920246.603776, type 3 (EV_ABS), code 1 (ABS_Y), value 2319
+Event: time 1795920246.603776, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 0
+Event: time 1795920246.603776, -------------- SYN_REPORT ------------
+Event: time 1795920246.637309, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 1
+Event: time 1795920246.637309, type 3 (EV_ABS), code 0 (ABS_X), value 4136
+Event: time 1795920246.637309, type 3 (EV_ABS), code 1 (ABS_Y), value 2409
+Event: time 1795920246.637309, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2685
+Event: time 1795920246.637309, -------------- SYN_REPORT ------------
+Event: time 1795920246.652625, type 3 (EV_ABS), code 0 (ABS_X), value 4128
+Event: time 1795920246.652625, type 3 (EV_ABS), code 1 (ABS_Y), value 2501
+Event: time 1795920246.652625, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2692
+Event: time 1795920246.652625, -------------- SYN_REPORT ------------
+Event: time 1795920246.666503, type 3 (EV_ABS), code 0 (ABS_X), value 4135
+Event: time 1795920246.666503, type 3 (EV_ABS), code 1 (ABS_Y), value 2621
+Event: time 1795920246.666503, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2696
+Event: time 1795920246.666503, -------------- SYN_REPORT ------------
+Event: time 1795920246.699136, type 3 (EV_ABS), code 0 (ABS_X), value 4189
+Event: time 1795920246.699136, type 3 (EV_ABS), code 1 (ABS_Y), value 2825
+Event: time 1795920246.699136, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2683
+Event: time 1795920246.699136, -------------- SYN_REPORT ------------
+Event: time 1795920246.713871, type 3 (EV_ABS), code 0 (ABS_X), value 4253
+Event: time 1795920246.713871, type 3 (EV_ABS), code 1 (ABS_Y), value 2908
+Event: time 1795920246.713871, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2680
+Event: time 1795920246.713871, -------------- SYN_REPORT ------------
+Event: time 1795920246.747680, type 3 (EV_ABS), code 0 (ABS_X), value 4377
+Event: time 1795920246.747680, type 3 (EV_ABS), code 1 (ABS_Y), value 3019
+Event: time 1795920246.747680, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2684
+Event: time 1795920246.747680, -------------- SYN_REPORT ------------
+Event: time 1795920246.763747, type 3 (EV_ABS), code 0 (ABS_X), value 4438
+Event: time 1795920246.763747, type 3 (EV_ABS), code 1 (ABS_Y), value 3034
+Event: time 1795920246.763747, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2680
+Event: time 1795920246.763747, -------------- SYN_REPORT ------------
+Event: time 1795920246.778528, type 3 (EV_ABS), code 0 (ABS_X), value 4489
+Event: time 1795920246.778528, type 3 (EV_ABS), code 1 (ABS_Y), value 3030
+Event: time 1795920246.778528, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2684
+Event: time 1795920246.778528, -------------- SYN_REPORT ------------
+Event: time 1795920246.798184, type 3 (EV_ABS), code 0 (ABS_X), value 4616
+Event: time 1795920246.798184, type 3 (EV_ABS), code 1 (ABS_Y), value 2978
+Event: time 1795920246.798184, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2686
+Event: time 1795920246.798184, -------------- SYN_REPORT ------------
+Event: time 1795920246.815733, type 3 (EV_ABS), code 0 (ABS_X), value 4678
+Event: time 1795920246.815733, type 3 (EV_ABS), code 1 (ABS_Y), value 2927
+Event: time 1795920246.815733, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2676
+Event: time 1795920246.815733, -------------- SYN_REPORT ------------
+Event: time 1795920246.833256, type 3 (EV_ABS), code 0 (ABS_X), value 4722
+Event: time 1795920246.833256, type 3 (EV_ABS), code 1 (ABS_Y), value 2842
+Event: time 1795920246.833256, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2681
+Event: time 1795920246.833256, -------------- SYN_REPORT ------------
+Event: time 1795920246.869984, type 3 (EV_ABS), code 0 (ABS_X), value 4709
+Event: time 1795920246.869984, type 3 (EV_ABS), code 1 (ABS_Y), value 2615
+Event: time 1795920246.869984, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2686
+Event: time 1795920246.869984, -------------- SYN_REPORT ------------
+Event: time 1795920246.885150, type 3 (EV_ABS), code 0 (ABS_X), value 4646
+Event: time 1795920246.885150, type 3 (EV_ABS), code 1 (ABS_Y), value 2496
+Event: time 1795920246.885150, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2675
+Event: time 1795920246.885150, -------------- SYN_REPORT ------------
+Event: time 1795920246.908384, type 3 (EV_ABS), code 0 (ABS_X), value 4483
+Event: time 1795920246.908384, type 3 (EV_ABS), code 1 (ABS_Y), value 2308
+Event: time 1795920246.908384, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2689
+Event: time 1795920246.908384, -------------- SYN_REPORT ------------
+Event: time 1795920246.926257, type 3 (EV_ABS), code 0 (ABS_X), value 4367
+Event: time 1795920246.926257, type 3 (EV_ABS), code 1 (ABS_Y), value 2247
+Event: time 1795920246.926257, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2685
+Event: time 1795920246.926257, -------------- SYN_REPORT ------------
+Event: time 1795920246.943613, type 3 (EV_ABS), code 0 (ABS_X), value 4235
+Event: time 1795920246.943613, type 3 (EV_ABS), code 1 (ABS_Y), value 2208
+Event: time 1795920246.943613, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 2687
+Event: time 1795920246.943613, -------------- SYN_REPORT ------------
+Event: time 1795920246.965356, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 0
+Event: time 1795920246.965356, type 3 (EV_ABS), code 0 (ABS_X), value 4296
+Event: time 1795920246.965356, type 3 (EV_ABS), code 1 (ABS_Y), value 2234
+Event: time 1795920246.965356, type 3 (EV_ABS), code 24 (ABS_PRESSURE), value 0
+Event: time 1795920246.965356, -------------- SYN_REPORT ------------
+Event: time 1795920246.982761, type 3 (EV_ABS), code 0 (ABS_X), value 4384
+Event: time 1795920246.982761, type 3 (EV_ABS), code 1 (ABS_Y), value 2240
+Event: time 1795920246.982761, -------------- SYN_REPORT ------------
+Event: time 1795920246.997269, type 1 (EV_KEY), code 321 (BTN_TOOL_RUBBER), value 0
+Event: time 1795920246.997269, -------------- SYN_REPORT ------------
+Event: time 1795920247.807159, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 1
+Event: time 1795920247.807159, type 3 (EV_ABS), code 0 (ABS_X), value 3843
+Event: time 1795920247.807159, type 3 (EV_ABS), code 1 (ABS_Y), value 2362
+Event: time 1795920247.807159, -------------- SYN_REPORT ------------
+Event: time 1795920247.824811, type 1 (EV_KEY), code 320 (BTN_TOOL_PEN), value 0
+Event: time 1795920247.824811, -------------- SYN_REPORT ------------
+Event: time 1795920247.900194, type 1 (EV_KEY), code 321 (BTN_TOOL_RUBBER), value 1
+Event: time 1795920247.900194, type 3 (EV_ABS), code 0 (ABS_X), value 3821
+Event: time 1795920247.900194, type 3 (EV_ABS), code 1 (ABS_Y), value 2147
+Event: time 1795920247.900194, -------------- SYN_REPORT ------------
+Event: time 1795920247.927649, type 3 (EV_ABS), code 0 (ABS_X), value 3812
+Event: time 1795920247.927649, type 3 (EV_ABS), code 1 (ABS_Y), value 2139
+Event: time 1795920247.927649, -------------- SYN_REPORT ------------
+Event: time 1795920247.945024, type 3 (EV_ABS), code 0 (ABS_X), value 3814
+Event: time 1795920247.945024, type 3 (EV_ABS), code 1 (ABS_Y), value 2119
+Event: time 1795920247.945024, -------------- SYN_REPORT ------------
+Event: time 1795920247.970564, type 3 (EV_ABS), code 0 (ABS_X), value 3812
+Event: time 1795920247.970564, -------------- SYN_REPORT ------------
+Event: time 1795920247.973240, type 3 (EV_ABS), code 0 (ABS_X), value 3815
+Event: time 1795920247.973240, type 3 (EV_ABS), code 1 (ABS_Y), value 2121
+Event: time 1795920247.973240, -------------- SYN_REPORT ------------
+Event: time 1795920248.027807, type 3 (EV_ABS), code 0 (ABS_X), value 3867
+Event: time 1795920248.027807, type 3 (EV_ABS), code 1 (ABS_Y), value 2159
+Event: time 1795920248.027807, -------------- SYN_REPORT ------------
+Event: time 1795920248.042251, type 3 (EV_ABS), code 0 (ABS_X), value 3865
+Event: time 1795920248.042251, type 3 (EV_ABS), code 1 (ABS_Y), value 2158
+Event: time 1795920248.042251, -------------- SYN_REPORT ------------
+Event: time 1795920248.059979, type 3 (EV_ABS), code 0 (ABS_X), value 3862
+Event: time 1795920248.059979, type 3 (EV_ABS), code 1 (ABS_Y), value 2152
+Event: time 1795920248.059979, -------------- SYN_REPORT ------------
+Event: time 1795920248.078597, type 3 (EV_ABS), code 0 (ABS_X), value 3866
+Event: time 1795920248.078597, type 3 (EV_ABS), code 1 (ABS_Y), value 2153
+Event: time 1795920248.078597, -------------- SYN_REPORT ------------
+Event: time 1795920248.093719, type 3 (EV_ABS), code 0 (ABS_X), value 3878
+Event: time 1795920248.093719, type 3 (EV_ABS), code 1 (ABS_Y), value 2154
+Event: time 1795920248.093719, -------------- SYN_REPORT ------------
+Event: time 1795920248.108865, type 3 (EV_ABS), code 0 (ABS_X), value 3894
+Event: time 1795920248.108865, type 3 (EV_ABS), code 1 (ABS_Y), value 2164
+Event: time 1795920248.108865, -------------- SYN_REPORT ------------
+Event: time 1795920248.141048, type 3 (EV_ABS), code 0 (ABS_X), value 3928
+Event: time 1795920248.141048, type 3 (EV_ABS), code 1 (ABS_Y), value 2208
+Event: time 1795920248.141048, -------------- SYN_REPORT ------------
+Event: time 1795920248.155568, type 3 (EV_ABS), code 0 (ABS_X), value 3944
+Event: time 1795920248.155568, type 3 (EV_ABS), code 1 (ABS_Y), value 2222
+Event: time 1795920248.155568, -------------- SYN_REPORT ------------
+Event: time 1795920248.189249, type 3 (EV_ABS), code 0 (ABS_X), value 3966
+Event: time 1795920248.189249, type 3 (EV_ABS), code 1 (ABS_Y), value 2252
+Event: time 1795920248.189249, -------------- SYN_REPORT ------------
+Event: time 1795920248.239463, type 3 (EV_ABS), code 0 (ABS_X), value 3976
+Event: time 1795920248.239463, type 3 (EV_ABS), code 1 (ABS_Y), value 2301
+Event: time 1795920248.239463, -------------- SYN_REPORT ------------
+Event: time 1795920248.256519, type 3 (EV_ABS), code 0 (ABS_X), value 3975
+Event: time 1795920248.256519, type 3 (EV_ABS), code 1 (ABS_Y), value 2303
+Event: time 1795920248.256519, -------------- SYN_REPORT ------------
+Event: time 1795920248.271310, type 3 (EV_ABS), code 1 (ABS_Y), value 2312
+Event: time 1795920248.271310, -------------- SYN_REPORT ------------
+Event: time 1795920248.306537, type 3 (EV_ABS), code 1 (ABS_Y), value 2323
+Event: time 1795920248.306537, -------------- SYN_REPORT ------------
+Event: time 1795920248.317957, type 3 (EV_ABS), code 0 (ABS_X), value 3977
+Event: time 1795920248.317957, type 3 (EV_ABS), code 1 (ABS_Y), value 2324
+Event: time 1795920248.317957, -------------- SYN_REPORT ------------
+Event: time 1795920248.345814, type 3 (EV_ABS), code 0 (ABS_X), value 3984
+Event: time 1795920248.345814, type 3 (EV_ABS), code 1 (ABS_Y), value 2336
+Event: time 1795920248.345814, -------------- SYN_REPORT ------------
+Event: time 1795920248.360508, type 3 (EV_ABS), code 0 (ABS_X), value 3982
+Event: time 1795920248.360508, type 3 (EV_ABS), code 1 (ABS_Y), value 2343
+Event: time 1795920248.360508, -------------- SYN_REPORT ------------
+Event: time 1795920248.378153, type 3 (EV_ABS), code 0 (ABS_X), value 3984
+Event: time 1795920248.378153, type 3 (EV_ABS), code 1 (ABS_Y), value 2346
+Event: time 1795920248.378153, -------------- SYN_REPORT ------------
+Event: time 1795920248.399776, type 3 (EV_ABS), code 0 (ABS_X), value 3986
+Event: time 1795920248.399776, type 3 (EV_ABS), code 1 (ABS_Y), value 2349
+Event: time 1795920248.399776, -------------- SYN_REPORT ------------
+Event: time 1795920248.414372, type 3 (EV_ABS), code 0 (ABS_X), value 3992
+Event: time 1795920248.414372, type 3 (EV_ABS), code 1 (ABS_Y), value 2356
+Event: time 1795920248.414372, -------------- SYN_REPORT ------------
+Event: time 1795920248.432249, type 3 (EV_ABS), code 0 (ABS_X), value 4002
+Event: time 1795920248.432249, type 3 (EV_ABS), code 1 (ABS_Y), value 2363
+Event: time 1795920248.432249, -------------- SYN_REPORT ------------
+Event: time 1795920248.459874, type 3 (EV_ABS), code 0 (ABS_X), value 4000
+Event: time 1795920248.459874, type 3 (EV_ABS), code 1 (ABS_Y), value 2360
+Event: time 1795920248.459874, -------------- SYN_REPORT ------------
+Event: time 1795920248.477523, type 3 (EV_ABS), code 0 (ABS_X), value 3994
+Event: time 1795920248.477523, type 3 (EV_ABS), code 1 (ABS_Y), value 2361
+Event: time 1795920248.477523, -------------- SYN_REPORT ------------
+Event: time 1795920248.515163, type 3 (EV_ABS), code 0 (ABS_X), value 4023
+Event: time 1795920248.515163, type 3 (EV_ABS), code 1 (ABS_Y), value 2351
+Event: time 1795920248.515163, -------------- SYN_REPORT ------------
+Event: time 1795920248.532886, type 3 (EV_ABS), code 0 (ABS_X), value 4029
+Event: time 1795920248.532886, type 3 (EV_ABS), code 1 (ABS_Y), value 2344
+Event: time 1795920248.532886, -------------- SYN_REPORT ------------
+Event: time 1795920248.571261, type 3 (EV_ABS), code 0 (ABS_X), value 4015
+Event: time 1795920248.571261, type 3 (EV_ABS), code 1 (ABS_Y), value 2312
+Event: time 1795920248.571261, -------------- SYN_REPORT ------------
+Event: time 1795920248.589264, type 3 (EV_ABS), code 0 (ABS_X), value 4001
+Event: time 1795920248.589264, type 3 (EV_ABS), code 1 (ABS_Y), value 2310
+Event: time 1795920248.589264, -------------- SYN_REPORT ------------
+Event: time 1795920248.603823, type 3 (EV_ABS), code 0 (ABS_X), value 3983
+Event: time 1795920248.603823, type 3 (EV_ABS), code 1 (ABS_Y), value 2302
+Event: time 1795920248.603823, -------------- SYN_REPORT ------------
+Event: time 1795920248.636345, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 1
+Event: time 1795920248.636345, type 3 (EV_ABS), code 0 (ABS_X), value 3965
+Event: time 1795920248.636345, type 3 (EV_ABS), code 1 (ABS_Y), value 2294
+Event: time 1795920248.636345, -------------- SYN_REPORT ------------
+Event: time 1795920248.651338, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 0
+Event: time 1795920248.651338, type 3 (EV_ABS), code 0 (ABS_X), value 3951
+Event: time 1795920248.651338, type 3 (EV_ABS), code 1 (ABS_Y), value 2291
+Event: time 1795920248.651338, -------------- SYN_REPORT ------------
+Event: time 1795920248.684555, type 3 (EV_ABS), code 0 (ABS_X), value 3943
+Event: time 1795920248.684555, type 3 (EV_ABS), code 1 (ABS_Y), value 2239
+Event: time 1795920248.684555, -------------- SYN_REPORT ------------
+Event: time 1795920248.734385, type 3 (EV_ABS), code 0 (ABS_X), value 3937
+Event: time 1795920248.734385, type 3 (EV_ABS), code 1 (ABS_Y), value 2223
+Event: time 1795920248.734385, -------------- SYN_REPORT ------------
+Event: time 1795920248.752325, type 3 (EV_ABS), code 0 (ABS_X), value 3936
+Event: time 1795920248.752325, type 3 (EV_ABS), code 1 (ABS_Y), value 2216
+Event: time 1795920248.752325, -------------- SYN_REPORT ------------
+Event: time 1795920248.769818, type 3 (EV_ABS), code 1 (ABS_Y), value 2212
+Event: time 1795920248.769818, -------------- SYN_REPORT ------------
+Event: time 1795920248.791438, type 3 (EV_ABS), code 0 (ABS_X), value 3935
+Event: time 1795920248.791438, type 3 (EV_ABS), code 1 (ABS_Y), value 2211
+Event: time 1795920248.791438, -------------- SYN_REPORT ------------
+Event: time 1795920248.805768, type 3 (EV_ABS), code 0 (ABS_X), value 3937
+Event: time 1795920248.805768, -------------- SYN_REPORT ------------
+Event: time 1795920248.820010, type 3 (EV_ABS), code 0 (ABS_X), value 3930
+Event: time 1795920248.820010, type 3 (EV_ABS), code 1 (ABS_Y), value 2203
+Event: time 1795920248.820010, -------------- SYN_REPORT ------------
+Event: time 1795920248.840539, type 3 (EV_ABS), code 0 (ABS_X), value 3843
+Event: time 1795920248.840539, type 3 (EV_ABS), code 1 (ABS_Y), value 2048
+Event: time 1795920248.840539, -------------- SYN_REPORT ------------
+Event: time 1795920248.858189, type 3 (EV_ABS), code 0 (ABS_X), value 3764
+Event: time 1795920248.858189, type 3 (EV_ABS), code 1 (ABS_Y), value 1840
+Event: time 1795920248.858189, -------------- SYN_REPORT ------------
+Event: time 1795920248.875694, type 3 (EV_ABS), code 0 (ABS_X), value 3644
+Event: time 1795920248.875694, type 3 (EV_ABS), code 1 (ABS_Y), value 1580
+Event: time 1795920248.875694, -------------- SYN_REPORT ------------
+Event: time 1795920248.903086, type 3 (EV_ABS), code 0 (ABS_X), value 3396
+Event: time 1795920248.903086, type 3 (EV_ABS), code 1 (ABS_Y), value 1117
+Event: time 1795920248.903086, -------------- SYN_REPORT ------------
+Event: time 1795920248.918378, type 3 (EV_ABS), code 0 (ABS_X), value 3285
+Event: time 1795920248.918378, type 3 (EV_ABS), code 1 (ABS_Y), value 942
+Event: time 1795920248.918378, -------------- SYN_REPORT ------------
+Event: time 1795920248.948214, type 3 (EV_ABS), code 0 (ABS_X), value 3075
+Event: time 1795920248.948214, type 3 (EV_ABS), code 1 (ABS_Y), value 741
+Event: time 1795920248.948214, -------------- SYN_REPORT ------------
+Event: time 1795920249.020516, type 1 (EV_KEY), code 321 (BTN_TOOL_RUBBER), value 0
+Event: time 1795920249.020516, -------------- SYN_REPORT ------------
