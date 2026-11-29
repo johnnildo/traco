@@ -3,7 +3,10 @@
 A pen drawing app for Linux tablets, written in Rust: an infinite canvas with pressure- and
 tilt-sensitive vector strokes. Developed on a Surface Pro 7 running COSMIC on Wayland.
 
-Status: early. M0 draws pressure-sensitive strokes on a fixed canvas. See `DESIGN.md` for the
+Built with heavy help from an AI coding assistant (Claude), under my direction and review.
+
+Status: early. The canvas pans, zooms and rotates with touch gestures and draws
+pressure-sensitive strokes; undo, the eraser, layers and export are next. See `DESIGN.md` for the
 plan (v1 = milestones M0-M4).
 
 ## Build and run
