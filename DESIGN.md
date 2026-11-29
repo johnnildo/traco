@@ -81,3 +81,15 @@ Capture 1, 28-Nov-2026 21:43 (`evtest` on `IPTSD Virtual Stylus`, 19 s):
 - Open (v1.x, not blocking): whether ~45 Hz is the panel firmware's rate or something iptsd or
   its config limits. Investigate with iptsd's own tools before tuning smoothing further.
 - Raw captures: `docs/pen-captures/`.
+
+## 7. Decisions made while building
+
+- **M1, world precision:** strokes are stored and sent to the GPU as f32 world coordinates (1 unit =
+  1 physical pixel at zoom 1), with zoom limited to 0.05x-40x, instead of the per-stroke f64 origin
+  of F1. At these limits the error stays below half a pixel for drawings up to ~100,000 px across.
+  Per-tile origins come with the tile cache if drawings outgrow that.
+- **M1, brush size:** a stroke's width is fixed on screen at the zoom it was drawn at, so zooming in
+  draws finer lines.
+- **M1, taps:** two- and three-finger taps are detected and logged; they become undo / redo in M2. A
+  two-finger double tap resets rotation. M2 must delay the single-tap undo by the double-tap window,
+  or a double tap will also undo.

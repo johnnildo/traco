@@ -4,7 +4,7 @@ use bytemuck::{Pod, Zeroable};
 
 #[derive(Clone, Copy, Debug)]
 pub struct Sample {
-    /// Physical pixels (M0 has no camera, so canvas = screen).
+    /// World units (= physical pixels at zoom 1).
     pub x: f32,
     pub y: f32,
     /// 0..1, already normalised.
@@ -46,19 +46,30 @@ impl Brush {
 
 pub struct Stroke {
     pub samples: Vec<Sample>,
+    /// Radii in world units: the brush is sized on screen at the zoom the stroke was drawn at.
     pub brush: Brush,
+    /// World units per screen pixel when the stroke was drawn.
+    px: f32,
 }
 
 impl Stroke {
-    pub fn new(brush: Brush, first: Sample) -> Self {
-        Self { samples: vec![first], brush }
+    /// `scale` is the camera zoom (screen pixels per world unit) at the start of the stroke.
+    pub fn new(brush: Brush, first: Sample, scale: f32) -> Self {
+        let px = 1.0 / scale;
+        let brush = Brush { max_radius: brush.max_radius * px, ..brush };
+        Self { samples: vec![first], brush, px }
     }
 
     /// Samples closer than half a pixel to the previous one only update its pressure:
     /// coincident points would break the centripetal spline's parameterisation.
     pub fn push(&mut self, s: Sample) {
+        // The contact event arrives before the first pressure reading, so the first sample is 0.
+        if self.samples.len() == 1 && self.samples[0].pressure == 0.0 {
+            self.samples[0].pressure = s.pressure;
+        }
+        let px = self.px;
         let last = self.samples.last_mut().expect("stroke has a first sample");
-        if (s.x - last.x).hypot(s.y - last.y) < 0.5 {
+        if (s.x - last.x).hypot(s.y - last.y) < 0.5 * px {
             last.pressure = last.pressure.max(s.pressure);
             return;
         }
@@ -86,7 +97,7 @@ impl Stroke {
             let p0 = if i > 0 { pt(i - 1) } else { sub(scale(p1, 2.0), p2) };
             let p3 = if i + 2 < s.len() { pt(i + 2) } else { sub(scale(p2, 2.0), p1) };
             let len = dist(p1, p2);
-            let steps = (len / 1.5).ceil().clamp(1.0, 64.0) as usize;
+            let steps = (len / (1.5 * self.px)).ceil().clamp(1.0, 64.0) as usize;
             for k in 1..=steps {
                 let t = k as f32 / steps as f32;
                 let p = centripetal(p0, p1, p2, p3, t);
@@ -150,8 +161,21 @@ mod tests {
     }
 
     #[test]
+    fn brush_is_sized_on_screen_at_the_current_zoom() {
+        let zoomed_in = Stroke::new(BRUSH, sample(0.0, 0.0, 1.0), 4.0);
+        assert_eq!(zoomed_in.brush.radius(1.0), 5.0 / 4.0);
+    }
+
+    #[test]
+    fn first_sample_takes_the_first_real_pressure() {
+        let mut stroke = Stroke::new(BRUSH, sample(0.0, 0.0, 0.0), 1.0);
+        stroke.push(sample(10.0, 0.0, 0.6));
+        assert_eq!(stroke.samples[0].pressure, 0.6);
+    }
+
+    #[test]
     fn tap_is_a_dot() {
-        let stroke = Stroke::new(BRUSH, sample(10.0, 10.0, 1.0));
+        let stroke = Stroke::new(BRUSH, sample(10.0, 10.0, 1.0), 1.0);
         let mut out = Vec::new();
         stroke.tessellate(&mut out);
         assert_eq!(out.len(), 1);
@@ -160,7 +184,7 @@ mod tests {
 
     #[test]
     fn spline_passes_through_samples_and_is_continuous() {
-        let mut stroke = Stroke::new(BRUSH, sample(0.0, 0.0, 0.2));
+        let mut stroke = Stroke::new(BRUSH, sample(0.0, 0.0, 0.2), 1.0);
         for (x, y) in [(30.0, 5.0), (60.0, 40.0), (65.0, 90.0)] {
             stroke.push(sample(x, y, 0.8));
         }
@@ -178,7 +202,7 @@ mod tests {
 
     #[test]
     fn near_duplicate_samples_are_merged() {
-        let mut stroke = Stroke::new(BRUSH, sample(0.0, 0.0, 0.2));
+        let mut stroke = Stroke::new(BRUSH, sample(0.0, 0.0, 0.2), 1.0);
         stroke.push(sample(0.2, 0.1, 0.9));
         assert_eq!(stroke.samples.len(), 1);
         assert_eq!(stroke.samples[0].pressure, 0.9);

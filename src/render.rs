@@ -4,10 +4,14 @@ use std::sync::Arc;
 
 use winit::window::Window;
 
+use crate::camera::Camera;
 use crate::stroke::Segment;
 
 /// Paper and ink are linear RGB because the surface format is sRGB.
 const PAPER: wgpu::Color = wgpu::Color { r: 0.913, g: 0.888, b: 0.823, a: 1.0 };
+
+/// `Globals` in segment.wgsl: 12 f32s.
+const GLOBALS_SIZE: u64 = 48;
 
 pub struct Renderer {
     surface: wgpu::Surface<'static>,
@@ -73,7 +77,7 @@ impl Renderer {
         let shader = device.create_shader_module(wgpu::include_wgsl!("segment.wgsl"));
         let globals = device.create_buffer(&wgpu::BufferDescriptor {
             label: Some("globals"),
-            size: 16,
+            size: GLOBALS_SIZE,
             usage: wgpu::BufferUsages::UNIFORM | wgpu::BufferUsages::COPY_DST,
             mapped_at_creation: false,
         });
@@ -134,36 +138,56 @@ impl Renderer {
 
         let committed = InstanceBuffer::new(&device, "committed", 16 * 1024);
         let active = InstanceBuffer::new(&device, "active", 4 * 1024);
-        let r = Self { surface, device, queue, config, pipeline, globals, bind_group, committed, active };
-        r.write_globals();
-        Ok(r)
+        Ok(Self { surface, device, queue, config, pipeline, globals, bind_group, committed, active })
     }
 
     pub fn resize(&mut self, width: u32, height: u32) {
         self.config.width = width.max(1);
         self.config.height = height.max(1);
         self.surface.configure(&self.device, &self.config);
-        self.write_globals();
     }
 
-    fn write_globals(&self) {
-        let data = [self.config.width as f32, self.config.height as f32, 0.0, 0.0];
+    pub fn size(&self) -> [f64; 2] {
+        [self.config.width as f64, self.config.height as f64]
+    }
+
+    fn write_globals(&self, camera: &Camera) {
+        let [a, b, c, d, tx, ty] = camera.matrix();
+        let data: [f32; 12] = [
+            self.config.width as f32,
+            self.config.height as f32,
+            camera.scale as f32,
+            0.0,
+            a,
+            b,
+            c,
+            d,
+            tx,
+            ty,
+            0.0,
+            0.0,
+        ];
         self.queue.write_buffer(&self.globals, 0, bytemuck::cast_slice(&data));
     }
 
-    pub fn render(&mut self, committed: &[Segment], active: &[Segment]) {
+    /// Returns the time spent waiting for a surface texture, for slow-frame diagnostics.
+    pub fn render(&mut self, camera: &Camera, committed: &[Segment], active: &[Segment]) -> std::time::Duration {
+        self.write_globals(camera);
         self.committed.sync_append(&self.device, &self.queue, committed);
         self.active.replace(&self.device, &self.queue, active);
 
-        let frame = match self.surface.get_current_texture() {
+        let acquire_start = std::time::Instant::now();
+        let acquired = self.surface.get_current_texture();
+        let acquire = acquire_start.elapsed();
+        let frame = match acquired {
             wgpu::CurrentSurfaceTexture::Success(t) | wgpu::CurrentSurfaceTexture::Suboptimal(t) => t,
             wgpu::CurrentSurfaceTexture::Outdated | wgpu::CurrentSurfaceTexture::Lost => {
                 self.surface.configure(&self.device, &self.config);
-                return;
+                return acquire;
             }
             other => {
-                log::debug!("skipping frame: {other:?}");
-                return;
+                log::warn!("skipping frame: {other:?}");
+                return acquire;
             }
         };
         let view = frame.texture.create_view(&wgpu::TextureViewDescriptor::default());
@@ -190,6 +214,7 @@ impl Renderer {
         }
         self.queue.submit([encoder.finish()]);
         self.queue.present(frame);
+        acquire
     }
 }
 

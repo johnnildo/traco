@@ -3,7 +3,13 @@
 
 struct Globals {
     viewport: vec2<f32>,
-    _pad: vec2<f32>,
+    // Camera zoom: screen pixels per world unit.
+    scale: f32,
+    _pad: f32,
+    // World -> screen: x' = m.x*x + m.z*y + t.x, y' = m.y*x + m.w*y + t.y
+    m: vec4<f32>,
+    t: vec2<f32>,
+    _pad2: vec2<f32>,
 };
 
 @group(0) @binding(0) var<uniform> g: Globals;
@@ -31,19 +37,24 @@ fn vs(@builtin(vertex_index) vid: u32, inst: Instance) -> VOut {
         vec2(0.0, -1.0), vec2(1.0, 1.0), vec2(0.0, 1.0),
     );
     let c = corners[vid];
-    let d = inst.p1 - inst.p0;
+    // Everything below works in screen pixels, so the anti-aliasing stays one pixel wide.
+    let lin = mat2x2<f32>(g.m.xy, g.m.zw);
+    let p0 = lin * inst.p0 + g.t;
+    let p1 = lin * inst.p1 + g.t;
+    let r = inst.r * g.scale;
+    let d = p1 - p0;
     let len = length(d);
     let dir = select(vec2(1.0, 0.0), d / len, len > 1e-4);
     let nrm = vec2(-dir.y, dir.x);
-    let rmax = max(inst.r.x, inst.r.y) + 1.0; // +1 px for the anti-aliased edge
+    let rmax = max(r.x, r.y) + 1.0; // +1 px for the anti-aliased edge
     let along = mix(-rmax, len + rmax, c.x);
     let across = c.y * rmax;
-    let p = inst.p0 + dir * along + nrm * across;
+    let p = p0 + dir * along + nrm * across;
 
     var out: VOut;
     out.pos = vec4(p.x / g.viewport.x * 2.0 - 1.0, 1.0 - p.y / g.viewport.y * 2.0, 0.0, 1.0);
     out.local = vec2(along, across);
-    out.seg = vec4(len, inst.r.x, inst.r.y, 0.0);
+    out.seg = vec4(len, r.x, r.y, 0.0);
     out.color = inst.color;
     return out;
 }
